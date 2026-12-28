@@ -1,0 +1,65 @@
+PERFECT HEIST
+
+1.0.3
+- Jason peut maintenant faire tout le braquage, perçage compris.
+- Changez de personnage quand vous voulez : l'autre reprend le perçage là où il en était, sans payer une deuxième charge.
+- Changer pour un personnage loin de la banque ne compte pas comme une fuite : le braquage attend.
+- 9 langues : français, anglais, allemand, italien, espagnol (Espagne et Mexique), portugais (Brésil), polonais et russe. Le mod suit la langue du jeu, et passe en anglais pour les autres.
+- Une faute dans votre langue ? Dites-le-moi en commentaire.
+
+1.0.3 (English)
+- Jason can now do the whole heist, drilling included.
+- Switch characters whenever you want: the other one picks up the drilling where it was left, without paying a second charge.
+- Switching to a character far from the bank does not count as a getaway: the heist waits.
+- 9 languages: English, French, German, Italian, Spanish (Spain and Mexico), Portuguese (Brazil), Polish and Russian. The mod follows the game's language, and uses English for the others.
+- A mistake in your language? Tell me in the comments.
+
+1.0.2
+- Yasmani contacte maintenant tous les joueurs qui ont dépassé la mission "VCIA Takedown", même s'il reste des petits boulots des premiers chapitres.
+- Après une fuite propre, le jeu oublie vraiment le braquage : la police ne revient plus vous chercher et la sauvegarde ne reste plus bloquée.
+- Plus d'invite de perçage si une mission vient de laisser le coffre ouvert.
+- Merci à SIEMIPIER : ces corrections viennent de son Bank Heist Mod 1.0.6, réécrites pour Perfect Heist.
+
+1.0.2 (English)
+- Yasmani now contacts every player who is past the "VCIA Takedown" mission, even with side jobs left from the first chapters.
+- After a clean getaway, the game really forgets the heist: the police no longer come back for you, and saving is no longer blocked.
+- No more drill prompt if a mission has just left the vault open.
+- Thanks to SIEMIPIER: these fixes come from his Bank Heist Mod 1.0.6, rewritten for Perfect Heist.
+
+1.0.1
+- Correction importante : l'affichage du mod (statut, mini-jeux, jauges) ne fonctionnait pas dans la 1.0.0.
+- Le mod est maintenant disponible en anglais. Il suit la langue du jeu, ou se choisit dans le menu VISE.
+- Notice en anglais ajoutée (README.txt).
+- Le délai entre deux braquages s'affiche en "cooldown".
+
+1.0.1 (English)
+- Important fix: the mod's display (status, mini-games, gauges) did not work in 1.0.0.
+- The mod is now available in English. It follows the game's language, or you can choose it in the VISE menu.
+- English readme added (README.txt).
+
+
+1.0.0
+Ce qui change par rapport au Bank Heist Mod d'origine
+
+BRAQUAGE
+- Mini-jeu du circuit au PC de sécurité, pour couper l'alarme.
+- Mini-jeu des capteurs laser avant de percer, avec une aide à l'écran.
+- Les grosses banques sont plus difficiles.
+- Perceuse à surveiller : jauges de chauffe et de bruit.
+- Deux états clairs : Discrète ou Repérée.
+- Un garde qui vous cherche vous laisse quelques secondes pour réagir.
+- Les caméras vous dénoncent si l'enregistreur n'est pas détruit.
+- 60 minutes d'attente avant de rebraquer la même banque.
+
+BUTIN
+- Du vrai butin du jeu dans certains petits coffres vides : pierres précieuses et billets, à revendre chez Yasmani.
+- Une fuite parfaite rapproche votre profil criminel de "Professionnel".
+
+AMBIANCE ET CONFORT
+- Lucia tape au clavier pendant le piratage.
+- Sons des mini-jeux, sirène et radio de police.
+- Paiement par carte chez Yasmani.
+- Le mod se met en pause pendant les missions.
+
+À VENIR
+- Allemand et russe.

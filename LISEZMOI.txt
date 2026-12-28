@@ -1,0 +1,75 @@
+PERFECT HEIST 1.0.3
+par Raptor Legend
+
+Braquez les 8 banques de Leonida avec Lucia ou Jason : piratage, perceuse, petits coffres et fuite sans laisser de traces.
+Mod pour GTA VI 1.0.2.1, mode solo uniquement.
+
+
+CE QU'IL FAUT
+- VISE 0.9 ou plus récent, avec ses scripts ui_kit et prompt_helpers.
+Le plugin bhm-alarm-guard.asi, qui sert à couper l'alarme du coffre, est inclus.
+
+
+INSTALLATION
+1. Sauvegardez votre partie.
+2. Fermez le jeu.
+3. Copiez les dossiers "scripts" et "plugins" dans le dossier où se trouve VISE (le plus souvent le dossier "bin" du jeu), et acceptez de fusionner.
+4. Lancez le jeu.
+
+Mise à jour depuis une ancienne version : faites pareil et remplacez les fichiers. Votre progression est gardée.
+
+Ne renommez pas bhm.luau : le plugin d'alarme ne le retrouverait plus.
+Perfect Heist remplace Bank Heist Mod : les deux utilisent le même fichier bhm.luau. Gardez une copie de l'ancien si vous voulez y revenir.
+
+
+COMMENT JOUER
+1. Après la mission "VCIA Takedown", Yasmani vous contacte. Allez chercher la perceuse à son magasin.
+   Pour ne pas attendre : menu VISE, page "Perfect Heist", "Ignorer la vérification de mission".
+2. Entrez dans une banque avec Lucia ou Jason et une arme avec silencieux.
+   Vous pouvez changer de personnage pendant le braquage : l'autre reprend le perçage là où il en était.
+3. Salle de sécurité : piratez le PC pour couper l'alarme, puis tirez dans l'enregistreur vidéo.
+4. Devant le grand coffre : désactivez les capteurs laser, puis percez. Surveillez la chauffe et le bruit.
+5. Dans la chambre forte : tirez dans les petits coffres pour les ouvrir et ramassez le butin.
+6. Fuyez, puis revendez le butin à Yasmani.
+
+Une charge est utilisée par coffre. Les charges s'achètent chez Yasmani, par carte ou en liquide.
+
+
+TOUCHES (modifiables dans le menu VISE)
+F ou le bouton affiché : percer          Manette : Y
+E maintenu : faire tourner la perceuse   Manette : Y
+X : arrêter                              Manette : B
+Flèches : mini-jeux                      Manette : croix directionnelle
+
+
+LANGUE
+9 langues : français, anglais, allemand, italien, espagnol (Espagne et Mexique), portugais (Brésil), polonais et russe.
+Le mod suit la langue du jeu, et passe en anglais pour les autres.
+Pour choisir : menu VISE, page "Perfect Heist", "Langue". Votre choix est enregistré.
+
+
+RÉGLAGES
+Ouvrez bhm.luau avec un éditeur de texte. Les réglages sont au début du fichier, chacun avec son explication :
+minigames          mini-jeux activés ou non
+cooldown_minutes   délai avant de pouvoir rebraquer la même banque (60)
+locker_fill        chance de trouver du butin dans un petit coffre vide (0.5)
+locker_max         butins ajoutés au maximum par braquage (10)
+locker_gems        part de pierres précieuses, le reste en billets (0.8)
+
+
+BUG CONNU
+Un petit coffre vide peut rester vide si un butin vient d'apparaître juste à côté.
+
+
+CRÉDITS
+Perfect Heist : Raptor Legend.
+Basé sur Bank Heist Mod, copyright (c) 2026 the Bank Heist Mod authors, licence MIT.
+https://github.com/SIEMIPIER/Bank-Heist-Mod
+Le plugin bhm-alarm-guard.asi est le leur, inclus sans aucune modification.
+Licences de VISE et de modsdk : voir THIRD-PARTY-NOTICES.txt.
+Merci aux auteurs du Bank Heist Mod et de VISE.
+Noms des objets du jeu trouvés grâce au catalogue de ViceHook.
+Lettres : police Roboto, licence SIL Open Font License 1.1, voir LICENSE-ROBOTO.txt.
+Licence du mod : MIT, voir le fichier LICENSE.
+
+Mod de fan, non affilié à Rockstar Games.
